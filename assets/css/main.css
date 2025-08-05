@@ -1898,6 +1898,10 @@ ul {
     -ms-flex-align: center;
     align-items: center;
 }
+.header__logo
+{
+    width: 70px;
+}
 
 .onepage-nav {
     z-index: 999;
